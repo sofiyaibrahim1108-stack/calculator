@@ -11,7 +11,7 @@ app.set("view engine", "ejs")
 app.set("views", "./views");
 
 app.get("/", (req, res) => {
-    res.render("index")
+    res.render("index"
 })
 
 //store calculation
@@ -70,4 +70,5 @@ wss.on("connection", (ws) => {
 
 server.listen(3000, () => {
     console.log("Server running → http://localhost:3000");
+
 });
